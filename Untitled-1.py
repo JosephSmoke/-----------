@@ -7,3 +7,4 @@ root.geometry("300x250")
 label = Label(text="☺♣♦◘-A↨♀♫♀☼◄↕")
 label.pack()
 root.mainloop()
+/////
